@@ -12,3 +12,11 @@ Problemas que resuelve:
 -Marketing Segmentado: Extracción inteligente de datos para enviar campañas masivas de promociones (ej. vacunas) a dueños de mascotas registrados, basándose en el historial de la base de datos.
 
 -Eficiencia Operativa: Centralización de la gestión de clientes, historias médicas y trabajadores en una sola plataforma robusta.
+
+
+Datos extras: 
+-"Estoy desarrollando un sistema Full Stack para una veterinaria que utiliza React en el frontend y Node.js en el backend para gestionar la operativa diaria."
+
+-"Lo más importante es el módulo de comunicación. Identifiqué que las veterinarias pierden dinero cuando los clientes olvidan sus citas, así que integré una automatización con la API de WhatsApp para enviar recordatorios preventivos."
+
+-"El sistema permite segmentar la base de datos (perros/gatos) para enviar promociones masivas personalizadas, lo que aumenta la recurrencia de los clientes y genera ventas automáticas."
